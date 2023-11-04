@@ -21,7 +21,7 @@ Build from source code. You can build Midori Browser on Windows, macOS, and Linu
 
 Before making a contribution, please read building instructions for your platform:
 
-* on Linux
+* [on Linux](https://github.com/goastian/midori-desktop/wiki/Developers-Building-Midori-for-Linux)
 * on MacOS
 * on Windows
 
